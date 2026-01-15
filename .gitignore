@@ -1,12 +1,9 @@
 /.idea
 /build
 /dist
-/graph.txt
-/graph1.txt
-/graph2.txt
-/graph3.txt
-/GraphApp.exe
-/GraphApp.spec
+*.txt
+*.exe
+*.spec
 /results
 /results_2025-05-24_13-35-08
 /results_2025-05-25_00-27-39
